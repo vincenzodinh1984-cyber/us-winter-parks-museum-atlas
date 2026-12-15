@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vincenzodinh1984-cyber.github.io/us-winter-parks-museum-atlas/sitemap.xml
